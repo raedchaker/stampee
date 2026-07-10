@@ -53,6 +53,7 @@ The system should handle email delivery failures gracefully and use a queue-base
 
 ### Backend Stack
 
+<!-- I choose to continue with fastify because it is a minimal framework and module oriented and mainly because it is light and fast to implement -->
 - Framework: Node.js with Express, Fastify, or AdonisJS or any other server of Server/Framework of your choice
 - Language: TypeScript strongly recommended
 - Validation: Comprehensive input validation using Zod, Joi, or Vine
